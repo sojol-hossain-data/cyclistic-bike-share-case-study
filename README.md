@@ -41,7 +41,7 @@ Cyclistic, a fictional Chicago bike-share company, wants to convert casual rider
 ## Top three recommendations
 
 1. **Target casual riders who already ride in weekday commuter hours.** That is 31,422 rides, one in four casual rides. Show a pass-versus-membership cost comparison in the app and measure conversion against a control group.
-2. **Test a weekend-focused membership offer**, promoted Friday to Sunday. Track sign-ups and 90-day retention, and check that existing members do not simply downgrade.
+2. **Test a weekend-focused membership offer**, promoted Friday to Sunday. Track sign-ups and whether new members are still riding after 90 days, and check that existing members do not simply downgrade.
 3. **Run location-based campaigns at lakefront stations**, starting with Navy Pier, DuSable Lake Shore Dr & Monroe St, Shedd Aquarium and Millennium Park. Many riders there may be visitors, so ask for a home postcode before investing further.
 
 These are hypotheses to test. Trip data shows what riders do, not why they buy.
