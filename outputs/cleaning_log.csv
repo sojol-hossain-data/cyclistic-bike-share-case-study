@@ -1,0 +1,8 @@
+step,rows
+Raw rows,448494
+Duplicate ride IDs removed,0
+Clock-change rides repaired (kept),249
+Test station / warehouse removed,128
+Under 1 minute removed,8908
+24 hours or more removed,235
+Clean rows,439223
